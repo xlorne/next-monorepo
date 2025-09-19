@@ -1,8 +1,13 @@
-# Next.js Monorepo
+# Next.js SSR Monorepo
 
 ## 简介
 
-本项目采用 monorepo 架构，基于 Next.js 构建 Web 应用。通过 pnpm 管理依赖，支持多包协同开发与部署。
+本项目采用 **monorepo 架构**，基于 **Next.js SSR 模式** 构建 Web 应用。  
+项目特点：
+
+- `server` 作为主应用运行 SSR（服务端渲染），提高首屏加载速度和 SEO。
+- `packages/ui` 提供可复用 UI 组件库，通过 Client 组件形式在 server 页面中使用。
+- 使用 pnpm 管理依赖，实现多包协同开发、统一版本管理和快速构建。
 
 ## 目录结构
 
