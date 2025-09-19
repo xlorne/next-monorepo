@@ -1,0 +1,15 @@
+{
+  "name": "@next-monorepo/root",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build:ui": "pnpm run -F @next-monorepo/ui build",
+    "build:server": "pnpm run -F @next-monorepo/server build",
+    "build": "pnpm run build:ui && pnpm run build:server",
+    "dev": "pnpm run -F @next-monorepo/server dev",
+    "start": "pnpm run -F @next-monorepo/server start"
+  },
+  "author": "",
+  "license": "ISC"
+}
